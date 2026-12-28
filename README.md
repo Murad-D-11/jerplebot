@@ -2,6 +2,8 @@
 
 A Discord bot for a high school server. It keeps count of how often each member has joined and left, and announces when someone leaves.
 
+**[Portfolio write-up](https://dashdamirovmurad.com/projects.html#jerple_bot)** on my website.
+
 ## Commands
 
 | Command | What it does | Who can use it |
